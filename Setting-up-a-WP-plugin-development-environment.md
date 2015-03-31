@@ -1,6 +1,6 @@
 To simplify getting setup with a development environment for the plugin, we've setup a Docker image on Dockerhub that already has WP setup in development/debug mode.
 
-**Note**: If you're using a Mac, you'll need to already have [setup boot2docker](https://docs.docker.com/installation/mac/) and have boot2docker VM running.
+**Note**: If you're using a Mac, you'll need to already have [setup boot2docker](https://docs.docker.com/installation/mac/) and have the boot2docker VM running.
 
 ### Getting the image ###
 
